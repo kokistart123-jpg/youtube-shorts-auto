@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets, credentials & personal memos
+.env
+.env.*
+!.env.example
+client_secret*.json
+token.json
+tokens/
+acount/
+account*/
+
+# Generated outputs, logs & caches
+output/
+*.log
+*.tmp
+*.bak
+
+# Media binaries & third-party assets (BGM / avatars / fonts / raw videos)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.aac
+*.flac
+*.exe
+assets/avatars/*.png
+assets/avatars/*.jpg
+assets/avatars/*.jpeg
+assets/avatars/*.webp
+assets/backgrounds/*.png
+assets/backgrounds/*.jpg
+assets/backgrounds/*.jpeg
+assets/backgrounds/*.webp
+assets/fonts/*.ttf
+assets/fonts/*.ttc
+assets/fonts/*.otf
+assets/sfx/*.wav
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
